@@ -5,7 +5,9 @@
 -- Sumber: skema 3NF p04_normalisasi_25430001.md, ERD revisi Pertemuan 4,
 --         aturan bisnis dan domain nilai p02_kebutuhan_data_25430001.md
 
-USE perpus_001;
+-- Basis data TIDAK dipilih di sini (tanpa USE), agar skrip dapat dipasang ke
+-- perpus_001 maupun perpus_001_uji. Basis data dipilih oleh pemanggil, misalnya:
+--   mysql -u dev_001 -p perpus_001 -e "source install_uts_25430001.sql"
 
 -- =========================================
 -- HAPUS TABEL LAMA (anak dulu, lalu induk)

@@ -8,7 +8,7 @@
 -- Jika hasil nyata berbeda, JANGAN hapus harapan lama; tambahkan baris
 -- "Hasil nyata: ..." dan "Perbaikan: ..." di bawahnya.
 
-USE perpus_001;
+-- Tanpa USE: basis data dipilih di perintah mysql (perpus_001 atau perpus_001_uji).
 
 -- =========================================
 -- P01. KI-09 Daftar buku berdasarkan kategori (IN)

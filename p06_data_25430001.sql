@@ -5,7 +5,9 @@
 -- Semua nama orang, nomor, alamat, judul, pengarang, dan penerbit adalah FIKTIF.
 -- Keadaan data dianggap per 30 November 2026.
 
-USE perpus_001;
+-- Basis data TIDAK dipilih di sini (tanpa USE), agar skrip dapat dipasang ke
+-- perpus_001 maupun perpus_001_uji. Basis data dipilih oleh pemanggil, misalnya:
+--   mysql -u dev_001 -p perpus_001 -e "source install_uts_25430001.sql"
 
 -- =========================================
 -- DATA INDUK
